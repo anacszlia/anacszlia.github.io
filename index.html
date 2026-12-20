@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ana Claudia Sganzerla · Software Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Ana Claudia Sganzerla, Software Developer in Passo Fundo, RS, Brazil."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <canvas id="scene-objects" aria-hidden="true"></canvas>
+    <div class="scene-fallback" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#top">Ana Claudia Sganzerla</a>
+        <nav class="nav" aria-label="Primary">
+          <a href="#about" data-i18n="nav.about">About</a>
+          <a href="#experience" data-i18n="nav.experience">Experience</a>
+          <a href="#education" data-i18n="nav.education">Education</a>
+          <a href="#skills" data-i18n="nav.skills">Skills</a>
+          <a href="#work" data-i18n="nav.work">Work</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </nav>
+        <button
+          class="lang-toggle"
+          id="lang-toggle"
+          type="button"
+          aria-label="Switch language to Portuguese"
+        >
+          Português
+        </button>
+      </div>
+    </header>
+    <div class="mobile-stage" aria-hidden="true"></div>
+
+    <div class="scroll-root" id="scroll-root">
+    <main id="content">
+      <section class="hero panel" id="top" data-scene="sky">
+        <p class="eyebrow" data-i18n="hero.location">Passo Fundo, RS, Brazil</p>
+        <h1>Ana Claudia Sganzerla</h1>
+        <p class="headline" data-i18n="hero.headline">Software Developer</p>
+        <p class="lede" data-i18n="hero.lede">
+          Computer Science student with hands-on experience in data projects and
+          software development.
+        </p>
+        <div class="hero-actions">
+          <a class="button" href="#experience" data-i18n="hero.cta">View experience</a>
+          <a class="button ghost" href="mailto:anacsganzerla@gmail.com"
+            >anacsganzerla@gmail.com</a
+          >
+        </div>
+        <p class="scroll-hint" data-i18n="hero.scroll">
+          Scroll to move through the sky, the falling apple, and the spinning die.
+        </p>
+      </section>
+
+      <section class="panel" id="about" data-scene="sky">
+        <h2 data-i18n="about.title">About</h2>
+        <p data-i18n="about.body">
+          Analytical, curious, and self-directed, with a strong problem-solving
+          mindset, the ability to learn new technologies quickly, and experience
+          adapting to new projects. Solid foundation in algorithms and familiarity
+          with architectural patterns such as Clean Architecture and MVC. Seeking
+          opportunities to contribute to software engineering teams.
+        </p>
+      </section>
+
+      <section class="panel" id="experience" data-scene="apple">
+        <h2 data-i18n="experience.title">Experience</h2>
+        <div class="scene-window" aria-hidden="true"></div>
+
+        <article class="card">
+          <header>
+            <h3 data-i18n="experience.bis.role">Research Fellow</h3>
+            <p class="meta">
+              <span data-i18n="experience.bis.org"
+                >Brazilian Insect Survey (BIS) / eTrap Ecosystem · UPF, IFSul, and
+                Embrapa</span
+              >
+              <span data-i18n="experience.bis.dates">August 2026–Present</span>
+            </p>
+          </header>
+          <ul>
+            <li data-i18n="experience.bis.1">
+              Contributing to the development of an automated environmental
+              monitoring and insect-trapping system, integrating low-cost hardware,
+              industrial sensors, and computer vision for autonomous field
+              operation. Also developing a mobile application for insect
+              identification using images and real-time video.
+            </li>
+            <li data-i18n="experience.bis.2">
+              Developed and tested integration between web systems and embedded
+              hardware using Python and the RPi.GPIO library to control Raspberry
+              Pi GPIO pins, validating equipment operation based on sensor
+              activation conditions.
+            </li>
+            <li data-i18n="experience.bis.3">
+              Made architectural and security decisions directly impacting the
+              efficiency and reliability of a production system, including route
+              authentication, input validation, and N+1 query problem detection
+              and optimization.
+            </li>
+            <li data-i18n="experience.bis.4">
+              Integrated Android API functionalities, including on-device and
+              remote AI inference using TensorFlow Lite and YOLO for insect
+              detection. Applied techniques such as Sliding Window and QuadTree to
+              improve detection performance under mobile device resource
+              constraints, achieving a 70% increase in detection performance and a
+              200% reduction in local inference time.
+            </li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <header>
+            <h3 data-i18n="experience.web.role">
+              Web Developer / Customer Support
+            </h3>
+            <p class="meta">
+              <span data-i18n="experience.web.org">PHP and MySQL · Startup</span>
+              <span data-i18n="experience.web.dates"
+                >May–July 2026 (2 months)</span
+              >
+            </p>
+          </header>
+          <ul>
+            <li data-i18n="experience.web.1">
+              Provided customer support for public administration management
+              systems, answering questions and clarifying service-related issues.
+            </li>
+            <li data-i18n="experience.web.2">
+              Developed and maintained websites and landing pages using PHP, HTML,
+              CSS, and JavaScript, applying on-page SEO techniques to improve
+              search visibility and page structure.
+            </li>
+            <li data-i18n="experience.web.3">
+              Created document-processing scripts to automate data extraction from
+              more than 500 files.
+            </li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <header>
+            <h3 data-i18n="experience.full.role">Full Stack Developer</h3>
+            <p class="meta">
+              <span data-i18n="experience.full.org"
+                >Django and React Native · Startup</span
+              >
+              <span data-i18n="experience.full.dates"
+                >February–May 2026 (3 months)</span
+              >
+            </p>
+          </header>
+          <ul>
+            <li data-i18n="experience.full.1">
+              Developed backend systems with Django, focusing on performance,
+              scalability, and code organization.
+            </li>
+            <li data-i18n="experience.full.2">
+              Built REST APIs for cross-platform mobile applications with React
+              Native for the agricultural sector.
+            </li>
+            <li data-i18n="experience.full.3">
+              Integrated backend services with Firebase for authentication,
+              storage, and notifications.
+            </li>
+            <li data-i18n="experience.full.4">
+              Modeled business rules and relational database structures to support
+              the transition of a real estate brokerage system from a
+              single-tenant to a multi-tenant architecture.
+            </li>
+            <li data-i18n="experience.full.5">
+              Developed user interfaces following design system principles to
+              ensure visual consistency, usability, and component reuse.
+            </li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <header>
+            <h3 data-i18n="experience.data.role">Data Engineering</h3>
+            <p class="meta">
+              <span data-i18n="experience.data.org"
+                >GCP and Python · Compass UOL</span
+              >
+              <span data-i18n="experience.data.dates"
+                >2024–2025 (9 months)</span
+              >
+            </p>
+          </header>
+          <ul>
+            <li data-i18n="experience.data.1">
+              Created standardized technical documentation in Confluence, mapping
+              ML workflows and documenting the end-to-end data migration process
+              to Google Cloud Storage.
+            </li>
+            <li data-i18n="experience.data.2">
+              Validated, refined, and analyzed data in BigQuery using SQL,
+              ensuring data quality and alignment with business rules for
+              dashboards.
+            </li>
+            <li data-i18n="experience.data.3">
+              Developed ETL scripts in PySpark for data transformation, including
+              unpivot operations, file reading and writing, and complex processing
+              tasks.
+            </li>
+            <li data-i18n="experience.data.4">
+              Supported daily operations and automation using Python, Apache
+              Airflow, and generative AI tools.
+            </li>
+            <li data-i18n="experience.data.5">
+              Built Power BI reports using DAX to generate insights and support
+              decision-making.
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="panel" id="education" data-scene="apple">
+        <h2 data-i18n="education.title">Education</h2>
+        <div class="scene-window" aria-hidden="true"></div>
+        <article class="card">
+          <h3 data-i18n="education.degree">
+            Bachelor’s Degree in Computer Science
+          </h3>
+          <p data-i18n="education.school">
+            Federal Institute of Education, Science and Technology of Rio Grande
+            do Sul (IFSul), Passo Fundo Campus
+          </p>
+          <p class="meta">
+            <span data-i18n="education.semester">6th semester</span>
+            <span data-i18n="education.grad"
+              >Expected graduation: December 2027</span
+            >
+          </p>
+        </article>
+
+        <h2 class="subhead" data-i18n="certs.title">Certifications</h2>
+        <ul class="plain-list">
+          <li>AWS Certified Cloud Practitioner</li>
+          <li>Oracle AI Vector Search</li>
+          <li>Oracle Cloud Infrastructure AI Foundations Associate (2025)</li>
+          <li>
+            Oracle Cloud Infrastructure Generative AI Professional (2025)
+          </li>
+          <li>
+            Oracle Fusion AI Agent Studio Certified Foundations Associate
+            (Release 1)
+          </li>
+        </ul>
+      </section>
+
+      <section class="panel" id="skills" data-scene="die">
+        <h2 data-i18n="skills.title">Skills</h2>
+        <div class="scene-window" aria-hidden="true"></div>
+        <div class="skill-grid">
+          <article class="card">
+            <h3 data-i18n="skills.languages">Languages</h3>
+            <p>Python, C++, JavaScript, SQL</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="skills.backend">Backend</h3>
+            <p>Django, Node.js</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="skills.data">Data</h3>
+            <p>BigQuery, PySpark, Apache Airflow, Power BI</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="skills.cloud">Cloud</h3>
+            <p>AWS, Oracle Cloud Infrastructure</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="skills.genai">Generative AI tools</h3>
+            <p>Cursor, Claude, Gemini</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="skills.mobile">Mobile</h3>
+            <p>React Native, Kotlin</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="skills.devops">DevOps</h3>
+            <p>Docker</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="skills.db">Databases</h3>
+            <p>PostgreSQL, MySQL</p>
+          </article>
+        </div>
+
+        <h2 class="subhead" data-i18n="spoken.title">Spoken languages</h2>
+        <ul class="plain-list">
+          <li data-i18n="spoken.pt">Portuguese: Native</li>
+          <li data-i18n="spoken.en">English: Advanced (C1)</li>
+        </ul>
+      </section>
+
+      <section class="panel" id="work" data-scene="die">
+        <h2 data-i18n="work.title">Work drawn from the resume</h2>
+        <div class="scene-window" aria-hidden="true"></div>
+        <p class="section-intro" data-i18n="work.intro">
+          These items come from professional experience and academic activities
+          listed on the resume. They are not separate named products.
+        </p>
+        <div class="skill-grid">
+          <article class="card">
+            <h3 data-i18n="work.etrap.title">BIS / eTrap monitoring</h3>
+            <p data-i18n="work.etrap.body">
+              Automated environmental monitoring and insect trapping with
+              low-cost hardware, industrial sensors, and computer vision, plus a
+              mobile app for insect identification from images and real-time
+              video.
+            </p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="work.detect.title">Mobile insect detection</h3>
+            <p data-i18n="work.detect.body">
+              On-device and remote inference with TensorFlow Lite and YOLO,
+              using Sliding Window and QuadTree, with a 70% increase in detection
+              performance and a 200% reduction in local inference time.
+            </p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="work.docs.title">Document processing</h3>
+            <p data-i18n="work.docs.body">
+              Scripts that automated data extraction from more than 500 files.
+            </p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="work.agri.title">Agricultural REST APIs</h3>
+            <p data-i18n="work.agri.body">
+              Django backends and REST APIs for React Native mobile applications
+              in the agricultural sector, with Firebase for authentication,
+              storage, and notifications.
+            </p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="work.realty.title">Multi-tenant brokerage system</h3>
+            <p data-i18n="work.realty.body">
+              Business rules and relational database structures for moving a real
+              estate brokerage system from single-tenant to multi-tenant.
+            </p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="work.data.title">Cloud data migration</h3>
+            <p data-i18n="work.data.body">
+              Documentation of ML workflows and the end-to-end data migration to
+              Google Cloud Storage, with BigQuery validation and PySpark ETL.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel" id="achievements" data-scene="die">
+        <h2 data-i18n="achievements.title">Academic activities</h2>
+        <ul class="plain-list">
+          <li data-i18n="achievements.1">
+            National finalist in the 2025 SBC Brazilian Programming Contest.
+          </li>
+          <li data-i18n="achievements.2">
+            Participant in the Brazilian Summer School 2026 at Unicamp
+            (January–February 2026), completing an 85-hour program focused on
+            competitive programming, problem-solving, and advanced algorithms.
+          </li>
+          <li data-i18n="achievements.3">
+            Latin American finalist in the 2026 Women’s Programming Marathon,
+            placing 65th among more than 100 participants from 11 countries.
+          </li>
+          <li data-i18n="achievements.4">
+            Hackathon Solana&amp;Cursor finalist — build an application using
+            solana infrastructure and cursor Ide to solve a real problem.
+          </li>
+        </ul>
+      </section>
+
+      <section class="panel" id="contact" data-scene="die">
+        <h2 data-i18n="contact.title">Contact</h2>
+        <div class="scene-window" aria-hidden="true"></div>
+        <ul class="contact-list">
+          <li>
+            <span data-i18n="contact.email">Email</span>
+            <a href="mailto:anacsganzerla@gmail.com">anacsganzerla@gmail.com</a>
+          </li>
+          <li>
+            <span data-i18n="contact.phone">Phone</span>
+            <a href="tel:+5554981598440">+55 54 9 8159-8440</a>
+          </li>
+          <li>
+            <span data-i18n="contact.location">Location</span>
+            <span>Passo Fundo, RS, Brazil</span>
+          </li>
+          <li>
+            <span>LinkedIn</span>
+            <a
+              href="http://www.linkedin.com/in/ana-claudia-sganzerla-526325221"
+              rel="noopener noreferrer"
+              >linkedin.com/in/ana-claudia-sganzerla-526325221</a
+            >
+          </li>
+          <li>
+            <span>GitHub</span>
+            <a href="https://github.com/anacszlia" rel="noopener noreferrer"
+              >github.com/anacszlia</a
+            >
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p data-i18n="footer.note">
+        Facts on this page come from Ana Claudia Sganzerla’s resume.
+      </p>
+    </footer>
+    </div>
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./vendor/three.module.js"
+        }
+      }
+    </script>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
